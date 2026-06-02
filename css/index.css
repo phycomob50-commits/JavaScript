@@ -1,0 +1,10 @@
+.head{
+color: red;
+margin: auto;
+text-align: center;
+letter-spacing: 10px;
+}
+.form{
+border: 2px solid red;
+width: 40vw;
+}

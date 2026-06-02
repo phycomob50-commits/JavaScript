@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container-fluid p-5">
+        <div class="container-fluid">
+            <h1>Stock inventory dashboard </h1>
+            <p>Manage and tract your inventory</p>
+        </div>
+        <div class="container-fluid bg-warning p-1 text-danger p-1 rounded-2">
+            <p>Warnnig! Item are low in stock and need reordering</p>
+        </div>
+
+        <div class="container-fluid p-3">
+            <div class="row g-4">
+                <div class="border-0 col">
+                    <div class="card h-100 shadow">
+                        <div class="d-flex justify-content-between p-2">
+                            <div>
+                                <h4>Total Product</h4>
+                                <p>10000</p>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor"
+                                class="bi bi-box-seam" viewBox="0 0 16 16">
+                                <path
+                                    d="M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5l2.404.961L10.404 2zm3.564 1.426L5.596 5 8 5.961 14.154 3.5zm3.25 1.7-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border-0 col">
+                    <div class="card h-100 shadow">
+                        <div class="d-flex justify-content-between p-2">
+                            <div>
+                                <h4>Total Value</h4>
+                                <p>1000</p>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor"
+                                class="bi bi-bank" viewBox="0 0 16 16">
+                                <path
+                                    d="m8 0 6.61 3h.89a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5H15v7a.5.5 0 0 1 .485.38l.5 2a.498.498 0 0 1-.485.62H.5a.498.498 0 0 1-.485-.62l.5-2A.5.5 0 0 1 1 13V6H.5a.5.5 0 0 1-.5-.5v-2A.5.5 0 0 1 .5 3h.89zM3.777 3h8.447L8 1zM2 6v7h1V6zm2 0v7h2.5V6zm3.5 0v7h1V6zm2 0v7H12V6zM13 6v7h1V6zm2-1V4H1v1zm-.39 9H1.39l-.25 1h13.72z" />
+                            </svg>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border-0 col">
+                    <div class="card h-100 shadow">
+                        <div class="d-flex justify-content-between p-2">
+                            <div>
+                                <h4>In Stock</h4>
+                                <p>1000</p>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor"
+                                class="bi bi-exclamation-triangle" viewBox="0 0 16 16">
+                                <path
+                                    d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.15.15 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.2.2 0 0 1-.054.06.1.1 0 0 1-.066.017H1.146a.1.1 0 0 1-.066-.017.2.2 0 0 1-.054-.06.18.18 0 0 1 .002-.183L7.884 2.073a.15.15 0 0 1 .054-.057m1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767z" />
+                                <path
+                                    d="M7.002 12a1 1 0 1 1 2 0 1 1 0 0 1-2 0M7.1 5.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border-0 col">
+                    <div class="card h-100 shadow">
+                        <div class="d-flex justify-content-between p-2">
+                            <div>
+                                <h4>In Stock</h4>
+                                <p>1000</p>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor"
+                                class="bi bi-exclamation-triangle" viewBox="0 0 16 16">
+                                <path
+                                    d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.15.15 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.2.2 0 0 1-.054.06.1.1 0 0 1-.066.017H1.146a.1.1 0 0 1-.066-.017.2.2 0 0 1-.054-.06.18.18 0 0 1 .002-.183L7.884 2.073a.15.15 0 0 1 .054-.057m1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767z" />
+                                <path
+                                    d="M7.002 12a1 1 0 1 1 2 0 1 1 0 0 1-2 0M7.1 5.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-0 col pt-4">
+                <div class="card h-100 shadow">
+                    <div class="d-flex justify-content-between p-2">
+                        <div>
+                            <h4>In Stock</h4>
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="row g-4 pt-3 ps-5">
+                    <table>
+                        <tr>
+                            <th>
+                             <img style="width: 70px;height: 70px;" src="https://i.pinimg.com/1200x/74/33/6a/74336a33ed5530c61a69d4d24a3b08c4.jpg" alt="">
+                             Chicken rice
+                            </th>
+                            <th>
+                                <img style="width: 70px;height: 70px;" src="https://i.pinimg.com/736x/0b/0d/a1/0b0da17ec814128007190af745e668e7.jpg" alt="">
+                                Tinola
+                            </th>
+                            <th>
+                                <img style="width: 70px;height: 70px;" src="https://i.pinimg.com/736x/47/cc/8b/47cc8b54a2a162492d859f653e714a31.jpg" alt="">
+                                Caramell
+                            </th>
+                            <th>
+                                <img style="width: 70px;height: 70px;" src="https://i.pinimg.com/1200x/b6/bf/87/b6bf87867bb530dfb84baf529356029d.jpg" alt="">
+                                Storberry
+                            </th>
+                            <th>
+                                <img style="width: 70px;height: 70px;" src="https://i.pinimg.com/1200x/e9/7c/c7/e97cc7bfe0f5813c053d6960aaae7424.jpg" alt="">
+                                Nodle
+                            </th>
+                            <th>Supplier</th>
+                            <th>Action</th>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

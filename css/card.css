@@ -1,0 +1,47 @@
+.navbar{
+    width: 100vw;
+    height: 20vh;
+    border: 1px solid black;
+}
+.navbar > h1 {
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+.card{
+    width: 30vw;
+    height: 60vh;
+    box-shadow: 0 0 5px;
+    margin: 30px auto;
+    padding: 10px;
+    background-color: rgba(27, 21, 21, 0.166);
+}
+.card > .image{
+    width: 100%;
+    height: 60%;
+    
+    position: relative;
+    margin: auto;  
+}
+.card > .image > img{
+    width: 100%;
+    height: 100%;
+}
+.discount{
+    position: absolute;
+    width: 50px;
+    height: 20px;
+    padding: 10px;
+    background-color: rgba(108, 62, 71, 0.434);
+    color: rgb(255, 255, 255);
+    top: 10px;
+    left: 10px;
+    border-radius: 10px;
+}
+.title{
+    font-size: 100%;
+    padding: 15px;
+}
+/* .back{
+    background-image: url(https://i.pinimg.com/1200x/0f/89/ee/0f89eee10dd0883ed50bc57d5655a102.jpg);
+} */
