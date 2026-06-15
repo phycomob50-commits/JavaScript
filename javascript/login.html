@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let username;
+        let email;
+        let password;
+
+        username = prompt("Enter Name ");
+        if (username === "coca") {
+            email = prompt("Enter Email");
+            if (email ==="coca@gmail.com"){
+                password=Number(prompt("Enter Pasaword"));
+                if (password === "12345") {
+                    alert("Login su");
+                }
+                
+            }else{
+                alert("again");
+            }
+
+
+        } else {
+            alert("khos hery bro!!!");
+        }
+document.write("Name : "+username+ "<br>");
+document.write("Email : "+email+ "<br>");
+document.write("Password : "+password+ "<br>");
+    </script>
+</body>
+
+</html>

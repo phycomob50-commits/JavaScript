@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let code,qty,price,dis ;
+        let total,payment;
+        let name;
+
+        name=prompt("Enter Name ");
+        code=parseFloat(prompt("Enter Code "));
+        price=parseFloat(prompt("Enter Price "));
+        qty=parseFloat(prompt("Enter Qty"));
+        
+
+        total=qty*price;
+        
+
+        if(total<69){
+            dis=10
+        }else if(total>=70 && total<=100){
+            dis=20;
+        }else{
+            dis=99;
+        }
+
+        payment=total - (total*dis)/100;
+
+        document.write("Name : " + name + "<br>");
+        document.write("Code : " + code + "<br>");
+        document.write("Total : " + total + "<br>");
+        document.write("Discount : " + dis + "<br>");
+        document.write("Payment : " + payment);
+
+        
+    </script>
+</body>
+</html> 

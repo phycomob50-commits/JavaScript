@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 class="text-black active shadow fw bold text-center">List</h1>
+        <table class="table shadow">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Gender</th>
+                <th>Score1</th>
+                <th>Score2</th>
+                <th>Score3</th>
+                <th>Score4</th>
+                <th>Score5</th>
+            </tr>
+            <tr>
+                <td id="id"></td>
+                <td id="name"></td>
+                <td id="gender"></td>
+                <td id="poaition"></td>
+                <td id="salary"></td>
+                <td id="total"></td>
+                <td id="bonus"></td>
+            </tr>
+
+        </table>
+    </div>
+
+    <script>
+        let name, gender;
+        let id;
+        let score1, score2, score3, score4, score5;
+        let total_score, average, grade;
+
+        id = parseInt(prompt("Enter ID"));
+        name = prompt("Enter Name ");
+        gender = prompt("Enter Sex");
+        score1 = parseFloat(prompt("Enter Scor1"));
+        score2 = parseFloat(prompt("Enter Scor2"));
+        score3 = parseFloat(prompt("Enter Scor3"));
+        score4 = parseFloat(prompt("Enter Scor4"));
+        score5 = parseFloat(prompt("Enter Scor5"));
+
+
+        if (average >= 90) {
+            grade = A;
+
+        }
+        else if (average >= 80 && average < 90) {
+            grade = "B";
+        } else if (average >= 70 && average < 80) {
+            grade = "C";
+        } else if (average >= 60 && average < 70) {
+            grade = "D";
+        } else if (average >= 50 && average < 60) {
+            grade = "E";
+        } else {
+            grade = "F";
+        }
+
+        total_score = score1 + score2 + score3 + score4 + score5;
+        average = total_score / 5;
+
+        document.write("Total score :" + total_score + "<br>");
+        document.write("Average : " + average + "<br>");
+        document.write("Grade : " + grade + "<br>");
+
+    </script>
+</body>
+
+</html>

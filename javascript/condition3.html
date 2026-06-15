@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-black active shadow fw bold text-center mt-3">List</h1>
+        <table class="table shadow">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Gender</th>
+                <th>Position</th>
+                <th>Salary</th>
+                <th>Total</th>
+                <th>Bonus</th>
+            </tr>
+            <tr>
+                <td id="id"></td>
+                <td id="name"></td>
+                <td id="gender"></td>
+                <td id="position"></td>
+                <td id="salary"></td>
+                <td id="total"></td>
+                <td id="bonus"></td>
+            </tr>
+
+        </table>
+    </div>
+    <script>
+        let id;
+        let name;
+        let gender;
+        let position;
+        let total,salary,bonus;
+
+        id=prompt("Enter ID ");
+        name=prompt("Enter Name ");
+        gender=prompt("Enter Gender");
+        position=prompt("Enter Position");
+        salary=parseFloat(prompt("Enter salary"));
+        
+
+        if(position==="Manager"){
+            bonus=10;
+        }else if(position==="IT"){
+            bonus=20;
+        }else{
+            bonus=40;
+        }
+        total=salary+(salary*bonus)/100;
+
+        document.getElementById("id").innerHTML=id;
+        document.getElementById("name").innerHTML=name;
+        document.getElementById("gender").innerHTML=gender;
+        document.getElementById("position").innerHTML=position;
+        document.getElementById("salary").innerHTML=salary+"$";
+        document.getElementById("bonus").innerHTML=bonus;
+        document.getElementById("total").innerHTML=total+"$";
+
+
+
+
+
+
+
+    </script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    
+</body>
+</html>
